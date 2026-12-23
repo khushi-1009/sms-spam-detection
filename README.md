@@ -136,3 +136,6 @@ Through this project, I gained practical experience in Natural Language Processi
 Khushi
 
 Developed as a hands-on Machine Learning and NLP mini project.
+## 🌐 Live Demo
+
+[Try the SMS Spam Detector](https://khushi-sms-spam-detector.streamlit.app)
